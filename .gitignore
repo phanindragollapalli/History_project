@@ -9,3 +9,4 @@ __pycache__/
 *.toc
 docs/
 lec_slides/
+.~lock.*#

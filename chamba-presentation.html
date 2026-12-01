@@ -116,6 +116,34 @@ img, video, canvas, svg { max-width: 100%; max-height: 100%; }
 .num    { font-family: var(--f-stencil); font-weight: 700; line-height: .85; letter-spacing: -.02em; }
 .num sup, .num small { font-family: var(--f-label); font-weight: 800; font-size: 40px; vertical-align: top; letter-spacing: .02em; margin-left: 6px; }
 
+/* Small comparison graphics inside tablets (slide 13) */
+.cmp { margin-top: 26px; }
+.cmp-h { font-size: 18px; opacity: .8; margin-bottom: 12px; }
+.cmp-row { display: grid; grid-template-columns: 128px 1fr 44px; align-items: center; gap: 10px; margin-top: 8px; }
+.cmp-row .label { font-size: 18px; }
+.cmp-track { height: 18px; border-radius: 4px; background: rgba(128,128,128,.28); overflow: hidden; display: block; }
+.cmp-bar { display: block; height: 100%; border-radius: 4px; }
+.cmp-v { text-align: right; font-size: 22px !important; }
+.dots { display: grid; gap: 4px; }
+.dots i { display: block; aspect-ratio: 1; border-radius: 3px; background: currentColor; opacity: .22; }
+.dots i.on { opacity: 1; }
+.dots i.maybe { opacity: 1; background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
+.cmp-key { font-size: 17px; margin-top: 12px; opacity: .9; }
+.cmp-key b { display: inline-block; width: 14px; height: 14px; border-radius: 3px; background: currentColor; vertical-align: -1px; margin-right: 6px; }
+.cmp-key b.maybe { background: transparent; box-shadow: inset 0 0 0 2px currentColor; margin-left: 14px; }
+.tablet .num small.unit { font-size: 30px; }
+.src { font-size: 16px; line-height: 1.3; margin-top: 16px; padding-top: 12px; border-top: 2px solid currentColor; opacity: .85; }
+
+/* Answer slide (20): question-part cards with evidence rows */
+.ans { display: flex; flex-direction: column; border-top: 12px solid; padding: 28px 30px 26px; }
+.ans .pill { align-self: flex-start; }
+.ans .h3 { font-size: 30px; line-height: 1.05; margin-top: 16px; }
+.ans > .body-xs { margin-top: 12px; }
+.ans .ev { display: grid; grid-template-columns: 96px 1fr; gap: 10px; align-items: baseline; padding-top: 10px; margin-top: 10px; border-top: 1.5px solid rgba(10,10,10,.25); }
+.ans .ev.first { margin-top: auto; }
+.ans .ev .label { font-size: 17px; opacity: .75; }
+.ans .ev .body-xs { font-size: 18px; line-height: 1.35; }
+
 .bg-sienna  { background: var(--sienna);  color: var(--ink); }
 .bg-magenta { background: var(--magenta); color: var(--ink); }
 .bg-orange  { background: var(--orange);  color: var(--ink); }
@@ -601,33 +629,71 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      13 · DEAD LABOUR NEEDS LIVING LABOUR
      ===================================================== -->
-<section class="slide" data-notes="Now ownership and labour. In Brahmaur, Rajputs and Brahmans, about 75 percent of the people, own 97.9 percent of the sheep and goats. That is the accumulated surplus. But they need Sipis to herd, shear, weave and drum. In Chitrari, purity rules barred Brahmins from gripping the plough, so six attached Hali ploughmen tilled the land of 311 Brahmins for a share of the crop. In Maingal, two Lohar households forge every ploughshare and sickle and are paid in sheaves of grain. Dependence runs both ways, but unequally.">
+<section class="slide" data-notes="Now ownership and labour. Each card reads the same way: the number, what it counts, a comparison, and the page it comes from. In Brahmaur, Rajputs and Brahmans own 97.9 percent of the village&#x27;s 4,484 sheep and goats. They are about 75 percent of the people, so the flocks are even more concentrated than the population: 8.1 animals per person for them, 0.8 for the Sipis. That stored wealth is what we call dead labour. But flocks need herders. A hired shepherd, a pohal, earns two or four sheep out of every hundred he herds, plus two rupees a month, meals, clothes and wool; that is page 44 of the survey. Sipis, who own only 2 percent of the flocks, also shear, weave and drum at the Nawala feast. In Chitrari, purity rules kept Brahmins from gripping the plough, so just six Halis, from two households, did the ploughing in a village of 311 Brahmins, for a share of the crop. In Maingal, two Lohar households are the only smiths among forty. They forge and mend the ploughshares and sickles of Gujjar and Hindu farmers alike, and are paid not in cash but in khalian, sheaves from the threshing floor. In every village the owners depended on a small group of workers, and the workers depended on the owners for their living. Dependence ran both ways, but unequally.">
     <div class="topbar reveal"><span>Section 02 · Labour</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">Owners needed workers</h2>
-    <div style="position:absolute;left:var(--pad);right:var(--pad);top:250px;height:720px;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)">
+    <p class="body-sm reveal" style="--d:.1s;position:absolute;right:var(--pad);top:116px;width:470px;border-left:6px solid var(--ink);padding-left:22px">Upper castes held the stored wealth: flocks and land. Small service castes did the work, paid mostly in kind. <b>Each side needed the other, but not equally.</b></p>
+    <div style="position:absolute;left:var(--pad);right:var(--pad);top:250px;height:730px;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap)">
+        <!-- 1 · Brahmaur owners -->
         <div class="tablet bg-black reveal" style="--d:.15s">
-            <div class="label" style="color:var(--mustard)">Dead labour · Brahmaur</div>
-            <div class="num" style="font-size:150px;margin-top:30px;color:var(--mustard)">97.9<small>%</small></div>
-            <div class="h3" style="margin-top:auto;font-size:34px">of sheep &amp; goats owned by Rajputs and Brahmans</div>
-            <p class="body-sm" style="margin-top:12px;opacity:.8">Who together are 75% of the village.</p>
+            <div class="label" style="color:var(--mustard)">Brahmaur · Flock owners</div>
+            <div class="num" style="font-size:118px;margin-top:22px;color:var(--mustard)">97.9<small>%</small></div>
+            <div class="h3" style="margin-top:16px;font-size:27px;line-height:1.08">of Brahmaur's 4,484 sheep &amp; goats belong to Rajputs and Brahmans</div>
+            <div class="cmp">
+                <div class="label cmp-h">Sheep &amp; goats per person</div>
+                <div class="cmp-row"><span class="label">Rajput + Brahman</span><span class="cmp-track"><span class="cmp-bar" style="width:100%;background:var(--mustard)"></span></span><span class="label cmp-v">8.1</span></div>
+                <div class="cmp-row"><span class="label">Sipi</span><span class="cmp-track"><span class="cmp-bar" style="width:9.7%;background:var(--bone)"></span></span><span class="label cmp-v">0.8</span></div>
+            </div>
+            <p class="body-xs" style="margin-top:auto">Rajputs and Brahmans are 75% of the people. The flock is the village's stored wealth (its <i>dead labour</i>), and it stays with them.</p>
+            <div class="label src">Brahmaur 1961 · p. 44 sheep table · p. 18 Table IV · REC_007</div>
         </div>
+        <!-- 2 · Brahmaur hired shepherds -->
         <div class="tablet bg-teal reveal" style="--d:.3s">
-            <div class="label">Brahmaur · Sipis</div>
-            <div class="num" style="font-size:150px;margin-top:30px">2–4<small>%</small></div>
-            <div class="h3" style="margin-top:auto">Hired shepherds</div>
-            <p class="body-sm" style="margin-top:12px">Rs 2 a month, meals, wool and a 2–4% share of new lambs. Sipis also sheared, wove the cloth and drummed at the Nawala feast.</p>
+            <div class="label">Brahmaur · Hired shepherds</div>
+            <div class="num" style="font-size:118px;margin-top:22px">2–4<small class="unit">per 100</small></div>
+            <div class="h3" style="margin-top:16px;font-size:27px;line-height:1.08">sheep from every 100 herded: the hired shepherd's (<i>pohal</i>'s) share</div>
+            <div class="cmp">
+                <div class="label cmp-h">One flock of 100 · pohal's share</div>
+                <div class="dots" style="grid-template-columns:repeat(20,1fr)">
+                    <i class="on"></i><i class="on"></i><i class="maybe"></i><i class="maybe"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="label cmp-key"><b></b>2 sheep<b class="maybe"></b>up to 4</div>
+            </div>
+            <p class="body-xs" style="margin-top:auto">Plus Rs 2 a month, meals, clothes and wool. Sipis, who own just 2% of the flocks, herd, shear, weave and drum at the Nawala feast.</p>
+            <div class="label src">Brahmaur 1961 · p. 44 (PAS_001) · p. 24 · p. 62 · REL_001–003</div>
         </div>
+        <!-- 3 · Chitrari ploughmen -->
         <div class="tablet bg-sienna reveal" style="--d:.45s">
-            <div class="label">Chitrari · Halis</div>
-            <div class="num" style="font-size:150px;margin-top:30px">6</div>
-            <div class="h3" style="margin-top:auto">Ploughmen for 311 Brahmins</div>
-            <p class="body-sm" style="margin-top:12px">Purity rules barred Brahmins from gripping the plough, so attached Halis tilled their land for a share of the crop.</p>
+            <div class="label">Chitrari · Ploughmen</div>
+            <div class="num" style="font-size:118px;margin-top:22px">6<small class="unit">people</small></div>
+            <div class="h3" style="margin-top:16px;font-size:27px;line-height:1.08">Halis (2 households) do the ploughing in a village that is 77% Brahmin</div>
+            <div class="cmp">
+                <div class="label cmp-h">People in Chitrari, 1961</div>
+                <div class="cmp-row"><span class="label">Brahmins</span><span class="cmp-track"><span class="cmp-bar" style="width:100%;background:var(--ink)"></span></span><span class="label cmp-v">311</span></div>
+                <div class="cmp-row"><span class="label">Halis</span><span class="cmp-track"><span class="cmp-bar" style="width:1.9%;min-width:6px;background:var(--bone)"></span></span><span class="label cmp-v">6</span></div>
+            </div>
+            <p class="body-xs" style="margin-top:auto">Purity rules kept Brahmins from gripping the plough, so the landowning majority relied on a tiny attached group, paid in crop shares.</p>
+            <div class="label src">Chitrari 1961 · p. 11 caste table · pp. 11–12 (PAS_007) · REL_005</div>
         </div>
+        <!-- 4 · Maingal smiths -->
         <div class="tablet bg-orange reveal" style="--d:.6s">
-            <div class="label">Maingal · Lohars</div>
-            <div class="num" style="font-size:150px;margin-top:30px">2</div>
-            <div class="h3" style="margin-top:auto">Smithy households</div>
-            <p class="body-sm" style="margin-top:12px">Forged ploughshares and sickles for Gujjars and Hindus alike, paid in <i>khalian</i>: sheaves from the threshing floor.</p>
+            <div class="label">Maingal · Smiths</div>
+            <div class="num" style="font-size:118px;margin-top:22px">2<small class="unit">households</small></div>
+            <div class="h3" style="margin-top:16px;font-size:27px;line-height:1.08">of Lohars: the only blacksmiths among Maingal's 40 households</div>
+            <div class="cmp">
+                <div class="label cmp-h">Maingal's 40 households</div>
+                <div class="dots" style="grid-template-columns:repeat(20,1fr)">
+                    <i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="label cmp-key"><b></b>Lohar household</div>
+            </div>
+            <p class="body-xs" style="margin-top:auto">They forge and mend ploughshares and sickles for Gujjar and Hindu farmers alike. No cash: they take <i>khalian</i>, sheaves from the threshing floor.</p>
+            <div class="label src">Maingal 1961 · p. 12 caste table · p. 33 (PAS_011) · REL_008</div>
         </div>
     </div>
     <div class="footer"><span class="pg"></span></div>
@@ -807,7 +873,44 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 </section>
 
 <!-- =====================================================
-     20 · CLOSING
+     20 · ANSWERING THE RESEARCH QUESTION
+     ===================================================== -->
+<section class="slide" data-notes="So, to answer our question directly. How did changing patterns of occupation and economic interdependence shape caste and religious relations between the late nineteenth century and 1961? In one line: work made rank, and exchange made neighbours. First, caste relations. Rank followed ownership. Rajputs and Brahmans held 97.9 percent of Brahmaur&#x27;s flocks, and Brahmins held Chitrari&#x27;s temple land. But that wealth needed workers: Sipi shepherds and weavers, Hali ploughmen, Lohar smiths, paid mostly in kind. Labour and dependence run through 8 of our 20 coded passages, and the pages are Brahmaur 44, Chitrari 11 and 12, and Maingal 33. Second, religious relations. In Maingal, Muslim Gujjars are 81.5 percent of the village. They kept 217 buffaloes on the forest slopes while Hindus farmed the terraces, and dung, bullock loans and milk passed between them. The survey records no disputes. Hindus and Muslims shared a village because they did not compete for the same niche. Third, change over time. Between 1881 and 1961 the census relabelled these people: Gaddi went from an occupation-and-place label in Ibbetson, to a racial rank in Rose, to a Scheduled Tribe. Cash markets for ghee grew. Yet Lohars were paid in customary dues in 1881 and still in khalian sheaves in 1961, and the Rajputs still owned the flocks. The one change from below was the Halis renaming themselves Aryas. So the answer is that occupation and interdependence built the hierarchy and the coexistence, and between 1881 and 1961 the labels changed faster than the work.">
+    <div class="topbar reveal"><span>Answering the question</span><span>Chamba 1881–1961</span></div>
+    <div class="card bg-mustard reveal" style="position:absolute;left:var(--pad);right:var(--pad);top:108px;display:flex;align-items:center;gap:28px;padding:22px 32px;--d:.05s">
+        <span class="pill bg-black" style="flex:none">Our question</span>
+        <span class="h3" style="font-size:27px;line-height:1.12">How did changing patterns of occupation and economic interdependence shape caste and religious relations, late 19th century to 1961?</span>
+    </div>
+    <div class="stencil reveal" style="position:absolute;left:var(--pad);top:262px;font-size:68px;line-height:1;white-space:nowrap;--d:.15s">Work made rank. <span style="color:var(--teal)">Exchange made neighbours.</span></div>
+    <p class="body reveal" style="position:absolute;left:var(--pad);top:350px;width:1700px;font-size:26px;--d:.25s">Occupation decided who owned the stored wealth and who supplied the labour. Interdependence turned that into caste hierarchy and into Hindu–Muslim coexistence. From 1881 to 1961 the census labels changed far more than the work did.</p>
+    <div style="position:absolute;left:var(--pad);right:var(--pad);top:470px;height:510px;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)">
+        <div class="card bg-paper ans reveal" style="--d:.35s;border-top-color:var(--sienna)">
+            <span class="pill bg-sienna">Caste relations</span>
+            <div class="h3">Rank followed ownership, and ownership needed workers</div>
+            <p class="body-xs">Upper castes held the flocks and temple land. Sipis, Halis and Lohars did the herding, ploughing and smithing, paid mostly in kind.</p>
+            <div class="ev first"><span class="label">Computed</span><p class="body-xs">97.9% of flocks with Rajputs &amp; Brahmans; labour or dependence in 8 of 20 coded passages</p></div>
+            <div class="ev"><span class="label">Archive</span><p class="body-xs">Brahmaur p.&nbsp;44 · Chitrari pp.&nbsp;11–12 · Maingal p.&nbsp;33</p></div>
+        </div>
+        <div class="card bg-paper ans reveal" style="--d:.45s;border-top-color:var(--teal)">
+            <span class="pill bg-teal">Religious relations</span>
+            <div class="h3">Hindus and Muslims shared a village by not sharing a niche</div>
+            <p class="body-xs">Gujjars dairied on the forest slopes; Hindus farmed the terraces. Dung, bullock loans and milk passed between them, and no disputes are recorded.</p>
+            <div class="ev first"><span class="label">Computed</span><p class="body-xs">Maingal 81.5% Gujjar, 217 buffaloes (none higher up); “Gujjar” 2.75 per 1,000 words</p></div>
+            <div class="ev"><span class="label">Archive</span><p class="body-xs">Maingal pp.&nbsp;12, 33 · Chitrari p.&nbsp;45</p></div>
+        </div>
+        <div class="card bg-paper ans reveal" style="--d:.55s;border-top-color:var(--magenta)">
+            <span class="pill bg-magenta">Change, 1881 → 1961</span>
+            <div class="h3">Labels changed faster than livelihoods</div>
+            <p class="body-xs">“Gaddi” moved from occupation label to racial rank to Scheduled Tribe, and ghee found a cash market. But Lohars took grain dues in both 1881 and 1961, and Halis renamed themselves Aryas.</p>
+            <div class="ev first"><span class="label">Computed</span><p class="body-xs">1881–1961 category crosswalk; 12 exchange links across 4 media; exchange the top code (9 of 20)</p></div>
+            <div class="ev"><span class="label">Archive</span><p class="body-xs">Ibbetson pp.&nbsp;248, 310 · Rose p.&nbsp;256 · Maingal p.&nbsp;33</p></div>
+        </div>
+    </div>
+    <div class="footer"><span class="pg"></span></div>
+</section>
+
+<!-- =====================================================
+     21 · CLOSING
      ===================================================== -->
 <section class="slide dark" data-notes="To close: Himalayan communities were neither timeless nor passive. They negotiated hierarchy, labour and survival inside the limits of the mountains. The full pipeline and data are in our repository and can be rerun with one script. Thank you; we&#x27;re happy to take questions.">
     <div class="topbar reveal"><span>Chamba 1881–1961</span><span>Thank you</span></div>
