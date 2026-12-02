@@ -1,6 +1,6 @@
 # Speaker notes: Chamba 1881–1961
 
-21 slides · about 13:25 of speaking at 140 words a minute. The same notes are in the PPTX notes pane and in the HTML deck (press N).
+21 slides · about 13:15 of speaking at 140 words a minute. The same notes are in the PPTX notes pane and in the HTML deck (press N).
 
 ## 1. Title
 
@@ -34,15 +34,15 @@ We combine two approaches. Historical materialism gives us categories. Who owns 
 
 ## 6. Four sources, read critically
 
-*~0:50 · 119 words*
+*~0:35 · 82 words*
 
-Our four sources together run to about two million words. Every source has an author, a purpose and a bias, so we read each one critically. Ibbetson counted and classified for revenue, in February, when herders were down in the foothills. Rose ranked castes as racial types; we read him against the grain, as evidence of colonial attitudes rather than of hill society. The 1931 census gives only state totals. The 1961 surveys give household detail, but mostly through official, male informants. Two cautions follow. First, the absence of a word is not the absence of people. Second, just as an embankment fixes a river to one course, the census fixed mobile herders to one place and one date.
+Our four sources together run to about two million words. Every source has an author, a purpose and a bias, so we read each one critically. Ibbetson counted and classified for revenue, in February, when herders were down in the foothills. Rose ranked castes as racial types; we read him against the grain, as evidence of colonial attitudes rather than of hill society. The 1931 census gives only state totals. The 1961 surveys give household detail, but mostly through official, male informants.
 
 ## 7. Computational methods
 
-*~0:55 · 132 words*
+*~0:50 · 115 words*
 
-Here is our computational pipeline. One: OCR in English, Hindi and Urdu turns about two million scanned words into searchable text. Two: keyword-in-context mining pulls a 250-character window around every mention of a community, a work term or an institution, which gives us 2,703 extracts across the four eras. Three: because the monographs differ in length, we normalise, dividing hits by words and multiplying by 1,000. For example, 'Gujjar' appears 194 times in the 70,551-word Maingal survey, which is 2.75 per thousand words. For livestock we divide animal counts by population. Four: we code 20 key passages with nine themes, such as labour, dependence and exchange. Five: coded exchanges become a network of 12 relationships, and every claim goes into a 45-row evidence register. One script reproduces all 36 tables and figures.
+Here is our computational pipeline. One: OCR in English, Hindi and Urdu turns about two million scanned words into searchable text. Two: keyword-in-context mining pulls a 250-character window around every mention of a community, a work term or an institution, which gives us 2,703 extracts across the four eras. Three: because the monographs differ in length, we normalise, dividing hits by words and multiplying by 1,000. For livestock we divide animal counts by population. Four: we code 20 key passages with nine themes, such as labour, dependence and exchange. Five: coded exchanges become a network of 12 relationships, and every claim goes into a 45-row evidence register. One script reproduces all 36 tables and figures.
 
 ## 8. How a claim is built
 
@@ -120,9 +120,9 @@ Now religion. In Maingal, 203 Muslim Gujjars live beside 38 Hindu Brahmins and R
 
 ## 17. Women's voices
 
-*~0:45 · 104 words*
+*~0:50 · 118 words*
 
-The official record is mostly male. The songs let us hear other voices. In this one, a Gaddi woman left behind during the migration climbs the thorny ridge barefoot, works the fields alone and depends on the patwari to write her letters. Other songs record a vow of 84 sheep to Shiva, shared by Brahmins, spirit mediums and Sipi drummers, and a lament for a shepherd who froze on the high pass. Only 1 of our 20 coded passages concerns gender, even though women churned the ghee, carried the loads and sang these songs. That is a gap in the archive, not in history.
+The official record is mostly male. The songs let us hear other voices. In this one, a Gaddi woman left behind during the migration climbs the thorny ridge barefoot, works the fields alone and depends on the patwari to write her letters. Other songs record a vow of 84 sheep to Shiva, shared by Brahmins, spirit mediums and Sipi drummers, and a love song about Bhonku, a hired shepherd, and Sonia, a Lahauli girl, each of whom dies on hearing false news of the other’s death. Only 1 of our 20 coded passages concerns gender, even though women churned the ghee, carried the loads and sang these songs. That is a gap in the archive, not in history.
 
 ## 18. The census changes its words
 
