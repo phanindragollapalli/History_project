@@ -1,6 +1,6 @@
 # Speaker notes: Chamba 1881–1961
 
-21 slides · about 13:15 of speaking at 140 words a minute. The same notes are in the PPTX notes pane and in the HTML deck (press N).
+21 slides · about 13:20 of speaking at 140 words a minute. The same notes are in the PPTX notes pane and in the HTML deck (press N).
 
 ## 1. Title
 
@@ -138,9 +138,9 @@ Here are our four conclusions, each with the evidence behind it. One: altitude s
 
 ## 20. Answering the research question
 
-*~1:45 · 250 words*
+*~1:50 · 261 words*
 
-So, to answer our question directly. How did changing patterns of occupation and economic interdependence shape caste and religious relations between the late nineteenth century and 1961? In one line: work made rank, and exchange made neighbours. First, caste relations. Rank followed ownership. Rajputs and Brahmans held 97.9 percent of Brahmaur's flocks, and Brahmins held Chitrari's temple land. But that wealth needed workers: Sipi shepherds and weavers, Hali ploughmen, Lohar smiths, paid mostly in kind. Labour and dependence run through 8 of our 20 coded passages, and the pages are Brahmaur 44, Chitrari 11 and 12, and Maingal 33. Second, religious relations. In Maingal, Muslim Gujjars are 81.5 percent of the village. They kept 217 buffaloes on the forest slopes while Hindus farmed the terraces, and dung, bullock loans and milk passed between them. The survey records no disputes. Hindus and Muslims shared a village because they did not compete for the same niche. Third, change over time. Between 1881 and 1961 the census relabelled these people: Gaddi went from an occupation-and-place label in Ibbetson, to a racial rank in Rose, to a Scheduled Tribe. Cash markets for ghee grew. Yet Lohars were paid in customary dues in 1881 and still in khalian sheaves in 1961, and the Rajputs still owned the flocks. The one change from below was the Halis renaming themselves Aryas. So the answer is that occupation and interdependence built the hierarchy and the coexistence, and between 1881 and 1961 the labels changed faster than the work.
+So, to answer our question directly. How did changing patterns of occupation and economic interdependence shape caste and religious relations between the late nineteenth century and 1961? In one line: work made rank, and exchange made neighbours. First, caste relations. Rank followed ownership. Rajputs and Brahmans held 97.9 percent of Brahmaur's flocks, and Brahmins held Chitrari's temple land. But that wealth needed workers: Sipi shepherds and weavers, Hali ploughmen, Lohar smiths, paid mostly in kind. Labour and dependence run through 8 of our 20 coded passages, and the pages are Brahmaur 44, Chitrari 11 and 12, and Maingal 33. Second, religious relations. In Maingal, Muslim Gujjars are 81.5 percent of the village. They kept 217 buffaloes on the forest slopes while Hindus farmed the terraces, and dung, bullock loans and milk passed between them. The survey records no disputes. Hindus and Muslims shared a village because they did not compete for the same niche. Third, change over time. Between 1881 and 1961 the census relabelled these people: Gaddi went from an occupation-and-place label in Ibbetson, to a racial rank in Rose, to a Scheduled Tribe. Cash markets for ghee grew. Yet Lohars were paid in customary dues in 1881 and still in khalian sheaves in 1961, and the Rajputs still owned the flocks. The one change from below was the Halis renaming themselves Aryas. So the answer is that a rigid caste hierarchy does not explain how these communities related to one another. Occupation and interdependence shaped those relationships, and between 1881 and 1961 the labels changed faster than the work.
 
 ## 21. Closing
 
