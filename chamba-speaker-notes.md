@@ -1,6 +1,6 @@
 # Speaker notes: Chamba 1881–1961
 
-21 slides · about 16:00 of speaking at 140 words a minute. The same notes are in the PPTX notes pane and in the HTML deck (press N).
+21 slides · about 13:25 of speaking at 140 words a minute. The same notes are in the PPTX notes pane and in the HTML deck (press N).
 
 ## 1. Title
 
@@ -46,45 +46,65 @@ Here is our computational pipeline. One: OCR in English, Hindi and Urdu turns ab
 
 ## 8. How a claim is built
 
-*~1:05 · 150 words*
+*~1:05 · 149 words*
 
-Here is how one claim is built from start to finish, using the shepherd's contract. We start from page 44 of the 1961 Brahmaur survey. The passage, which we label PAS_001, says that a hired shepherd, called a pohal, receives free meals, clothes and wool, two to four sheep per hundred, and two rupees a month. We code it for labour, dependence, exchange and mobility, with the flock owner and the hired shepherd as actors and a mixed cash-and-kind payment. It then becomes edge REL_001 in our network and row EV_TXT_001 in the evidence register, with its limitation noted. Only after that do we state the claim: wage labour existed inside pastoralism, and owners depended on hired shepherds. Finally we cross-check with numbers: Rajputs and Brahmans own 97.9 percent of the flocks, and the word 'Sipi' appears 47 times in the Brahmaur survey, once in Chitrari and never in Maingal.
+Our method is not simply collecting information; it is converting historical records into evidence-based claims.
+
+First, we digitised the historical surveys using OCR. We searched for keywords related to communities, occupations, economic activities and institutions and extracted surrounding text passages.
+
+Next, we coded 20 selected passages under nine themes. Coding means assigning labels to evidence so that similar issues can be identified and compared. For example, the shepherd’s contract was coded under labour, dependence and exchange.
+
+We then entered the coded information into tables. These tables help us identify the people involved, their occupations and what they exchanged. We used these relationships to build a network.
+
+Finally, by examining the repeated patterns and cross-checking them with other records, we developed our historical claims. For example, the shepherd’s contract shows that flock owners depended on hired workers. The ownership data further shows that most flocks belonged to Rajputs and Brahmins.
 
 ## 9. Three villages, three economies
 
-*~0:35 · 84 words*
+*~0:15 · 38 words*
 
-Now the three villages, in the surveys' own photographs. Brahmaur, at about 7,000 feet: 721 people, mostly Rajputs and Brahmans with Sipis as the service caste, 4,484 sheep and goats and not a single buffalo. Chitrari, at about 5,800 feet: 404 people, 77 percent Brahmin, on land granted to the Shakti Devi temple; 155 plough oxen and again no buffaloes. Maingal, at about 4,000 feet: 249 people, 81.5 percent Muslim Gujjar, living in byre-houses with 217 water buffaloes, beside Hindu cultivators and Lohar smiths.
+The three villages had different geographical settings and altitudes. Brahmaur was a high-altitude pastoral region, Chitrari was a terraced agricultural region, and Maingal was a lower, forested region.
+
+These geographical differences shaped their main occupations and economic systems.
 
 ## 10. What each altitude could carry (Figure 2)
 
-*~0:30 · 70 words*
+*~0:15 · 39 words*
 
-Figure 2 divides each village's livestock count by its population, so the size of the village doesn't distort the comparison. Brahmaur holds 6.22 sheep and goats per person and no buffaloes. Chitrari, a ploughing village, keeps mostly draft oxen, and also no buffaloes. Only Maingal, at 4,000 feet, has buffaloes: 217 head, or 0.87 per person. The numbers point to a line in altitude above which buffaloes are not kept.
+The livestock figures support this geographical pattern. Brahmaur had 6.22 sheep and goats per person, while Chitrari had mainly cattle and draught bullocks. Maingal had 0.87 buffaloes per person.
+
+This shows that each region supported different types of livestock.
 
 ## 11. The buffalo passage
 
-*~0:45 · 101 words*
+*~0:25 · 64 words*
 
-The numbers tell us what happened; this passage tells us why. A villager in Brahmaur did buy a buffalo to make money. In the cold its milk fell from nine seers to four, a drop of 55.6 percent, and he had to send it down to the low hills before winter. So the absence of buffaloes is not a Hindu ritual preference, because someone tried. It is a biological ceiling, where the environment itself shapes history. The photograph shows the alternative at Maingal's lower altitude. One limitation: this is a single recorded trial, so it is strong inference rather than proof.
+The Brahmaur survey provides an important explanation for the absence of buffaloes at high altitudes. It records that milk production fell from 9 seers to 4 seers during winter, a decline of 55.6%. This evidence suggests that the cold climate made buffalo rearing difficult and helps explain why no buffaloes were recorded in Brahmaur.
+
+This confirms that climate placed practical limits on livestock choices.
 
 ## 12. The texts follow the economy (Figure 1)
 
-*~0:30 · 69 words*
+*~0:25 · 64 words*
 
-Figure 1 asks whether the texts themselves follow the economies. They do. In Brahmaur the most frequent words are temple, Gaddi, sheep and Sipi. In Chitrari they are temple and Shiva. In Maingal they are Gujjar, Brahmin, Muslim and Lohar. 'Gujjar' scores zero in Brahmaur and 2.75 per thousand words in Maingal. One caution: these numbers measure what the surveyor paid attention to, not how many people lived there.
+We also compared keywords across the three surveys, adjusting the counts per 1,000 words. Brahmaur gives more attention to Gaddis, sheep and Sipis, and Maingal to Gujjars, Brahmins and Lohars. In Chitrari, “temple” is the most frequent term, and Halis appear more often than in the other two surveys.
+
+These figures show what each survey discussed most, not the actual population of these groups.
 
 ## 13. Owners needed workers
 
-*~1:40 · 228 words*
+*~0:25 · 57 words*
 
-Now ownership and labour. Each card reads the same way: the number, what it counts, a comparison, and the page it comes from. In Brahmaur, Rajputs and Brahmans own 97.9 percent of the village's 4,484 sheep and goats. They are about 75 percent of the people, so the flocks are even more concentrated than the population: 8.1 animals per person for them, 0.8 for the Sipis. That stored wealth is what we call dead labour. But flocks need herders. A hired shepherd, a pohal, earns two or four sheep out of every hundred he herds, plus two rupees a month, meals, clothes and wool; that is page 44 of the survey. Sipis, who own only 2 percent of the flocks, also shear, weave and drum at the Nawala feast. In Chitrari, purity rules kept Brahmins from gripping the plough, so just six Halis, from two households, did the ploughing in a village of 311 Brahmins, for a share of the crop. In Maingal, two Lohar households are the only smiths among forty. They forge and mend the ploughshares and sickles of Gujjar and Hindu farmers alike, and are paid not in cash but in khalian, sheaves from the threshing floor. In every village the owners depended on a small group of workers, and the workers depended on the owners for their living. Dependence ran both ways, but unequally.
+The evidence reveals a division between ownership and labour. In Brahmaur, Rajputs and Brahmins owned 97.9% of the flocks, while Sipis worked as shepherds and artisans. In Chitrari, Halis worked as ploughmen. In Maingal, Lohars provided blacksmith services and received grain.
+
+This shows that control over productive resources and the supply of labour were not equally distributed.
 
 ## 14. Who exchanged with whom (Figure 3)
 
-*~0:40 · 93 words*
+*~0:20 · 43 words*
 
-Figure 3 maps the 12 documented exchanges: groups on the left, and on the right the medium they were paid in. No single currency dominates. Cash pays shepherds and buys Gujjar ghee in the Chamba bazaar. Crop shares pay Halis and temple pipers. Grain, dung and sheep-penning are bartered. And ritual gifts, like the sacrificed ram's neck, go to Sipi drummers. Exchange was also the most frequent theme in our coded passages, 9 of 20. Markets grew over this period, but custom did not disappear: the economy worked in several tiers at once.
+Finally, we mapped 12 documented exchange relationships. These included cash payments, crop shares, goods and ritual gifts.
+
+The important finding is that the village economy did not depend only on cash. Different communities exchanged goods and services in several ways, creating economic interdependence.
 
 ## 15. Tools, homes, rituals
 

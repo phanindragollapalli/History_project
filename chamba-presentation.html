@@ -236,6 +236,7 @@ img, video, canvas, svg { max-width: 100%; max-height: 100%; }
     transition: transform .35s var(--ease);
 }
 .notes-panel.open { transform: translateX(-50%) translateY(0); }
+#notesText { white-space: pre-line; }
 .notes-panel b { font: 800 13px/1 'Barlow Condensed'; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); display: block; margin-bottom: 8px; }
 
 .edit-hotzone { position: fixed; top: 0; left: 0; width: 80px; height: 80px; z-index: 10000; cursor: pointer; }
@@ -260,7 +261,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
      01 · COVER
      ===================================================== -->
 <section class="slide" data-notes="Our project studies three villages in the upper Ravi valley of Chamba district, Brahmaur, Chitrari and Maingal, between 1881 and 1961. They sit at three heights: roughly 7,000, 5,800 and 4,000 feet. That difference in altitude runs through everything we found. We ask how work, ownership and exchange shaped caste and religious relations there, and we answer with both close reading and computational analysis of the census record.">
-    <div class="topbar reveal"><span>Introduction to Historical Analysis · Final project</span><span>Upper Ravi Basin · Chamba</span></div>
+    <div class="topbar reveal"><span></span><span>Upper Ravi Basin · Chamba</span></div>
     <div class="stencil slam" style="position:absolute;left:72px;top:150px;font-size:215px;line-height:.86;--d:.1s">Chamba</div>
     <div class="num reveal" style="position:absolute;left:80px;top:370px;font-size:140px;color:var(--sienna);--d:.3s">1881—1961</div>
     <div class="reveal" style="position:absolute;left:84px;top:580px;width:880px;font:800 44px/1.08 var(--f-label);text-transform:uppercase;letter-spacing:.02em;--d:.45s">Occupation, ecology &amp; <span style="color:var(--sienna)">caste</span> across three Himalayan villages</div>
@@ -459,7 +460,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      08 · HOW A CLAIM IS BUILT (worked example)
      ===================================================== -->
-<section class="slide" data-notes="Here is how one claim is built from start to finish, using the shepherd&#x27;s contract. We start from page 44 of the 1961 Brahmaur survey. The passage, which we label PAS_001, says that a hired shepherd, called a pohal, receives free meals, clothes and wool, two to four sheep per hundred, and two rupees a month. We code it for labour, dependence, exchange and mobility, with the flock owner and the hired shepherd as actors and a mixed cash-and-kind payment. It then becomes edge REL_001 in our network and row EV_TXT_001 in the evidence register, with its limitation noted. Only after that do we state the claim: wage labour existed inside pastoralism, and owners depended on hired shepherds. Finally we cross-check with numbers: Rajputs and Brahmans own 97.9 percent of the flocks, and the word &#x27;Sipi&#x27; appears 47 times in the Brahmaur survey, once in Chitrari and never in Maingal.">
+<section class="slide" data-notes="Our method is not simply collecting information; it is converting historical records into evidence-based claims.&#10;&#10;First, we digitised the historical surveys using OCR. We searched for keywords related to communities, occupations, economic activities and institutions and extracted surrounding text passages.&#10;&#10;Next, we coded 20 selected passages under nine themes. Coding means assigning labels to evidence so that similar issues can be identified and compared. For example, the shepherd’s contract was coded under labour, dependence and exchange.&#10;&#10;We then entered the coded information into tables. These tables help us identify the people involved, their occupations and what they exchanged. We used these relationships to build a network.&#10;&#10;Finally, by examining the repeated patterns and cross-checking them with other records, we developed our historical claims. For example, the shepherd’s contract shows that flock owners depended on hired workers. The ownership data further shows that most flocks belonged to Rajputs and Brahmins.">
     <div class="topbar reveal"><span>Method · worked example</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">How a claim is built</h2>
     <div style="position:absolute;left:var(--pad);right:var(--pad);top:250px;height:470px;display:flex;gap:14px">
@@ -511,7 +512,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      09 · THREE LANDSCAPES (1961 photographs)
      ===================================================== -->
-<section class="slide" data-notes="Now the three villages, in the surveys&#x27; own photographs. Brahmaur, at about 7,000 feet: 721 people, mostly Rajputs and Brahmans with Sipis as the service caste, 4,484 sheep and goats and not a single buffalo. Chitrari, at about 5,800 feet: 404 people, 77 percent Brahmin, on land granted to the Shakti Devi temple; 155 plough oxen and again no buffaloes. Maingal, at about 4,000 feet: 249 people, 81.5 percent Muslim Gujjar, living in byre-houses with 217 water buffaloes, beside Hindu cultivators and Lohar smiths.">
+<section class="slide" data-notes="The three villages had different geographical settings and altitudes. Brahmaur was a high-altitude pastoral region, Chitrari was a terraced agricultural region, and Maingal was a lower, forested region.&#10;&#10;These geographical differences shaped their main occupations and economic systems.">
     <div class="topbar reveal"><span>Section 01 · Altitude</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">Three villages, three economies</h2>
     <div style="position:absolute;left:var(--pad);right:var(--pad);top:250px;height:720px;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap)">
@@ -543,7 +544,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      10 · RESULT: FIGURE 2 LIVESTOCK
      ===================================================== -->
-<section class="slide" data-notes="Figure 2 divides each village&#x27;s livestock count by its population, so the size of the village doesn&#x27;t distort the comparison. Brahmaur holds 6.22 sheep and goats per person and no buffaloes. Chitrari, a ploughing village, keeps mostly draft oxen, and also no buffaloes. Only Maingal, at 4,000 feet, has buffaloes: 217 head, or 0.87 per person. The numbers point to a line in altitude above which buffaloes are not kept.">
+<section class="slide" data-notes="The livestock figures support this geographical pattern. Brahmaur had 6.22 sheep and goats per person, while Chitrari had mainly cattle and draught bullocks. Maingal had 0.87 buffaloes per person.&#10;&#10;This shows that each region supported different types of livestock.">
     <div class="topbar reveal"><span>Section 01 · Result</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">What each altitude could carry</h2>
     <div class="fig reveal" style="position:absolute;left:var(--pad);top:250px;width:1180px;height:720px;--d:.15s">
@@ -570,7 +571,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      11 · QUOTE: THE MILK THAT DROPPED (+ photo)
      ===================================================== -->
-<section class="slide dark" data-notes="The numbers tell us what happened; this passage tells us why. A villager in Brahmaur did buy a buffalo to make money. In the cold its milk fell from nine seers to four, a drop of 55.6 percent, and he had to send it down to the low hills before winter. So the absence of buffaloes is not a Hindu ritual preference, because someone tried. It is a biological ceiling, where the environment itself shapes history. The photograph shows the alternative at Maingal&#x27;s lower altitude. One limitation: this is a single recorded trial, so it is strong inference rather than proof.">
+<section class="slide dark" data-notes="The Brahmaur survey provides an important explanation for the absence of buffaloes at high altitudes. It records that milk production fell from 9 seers to 4 seers during winter, a decline of 55.6%. This evidence suggests that the cold climate made buffalo rearing difficult and helps explain why no buffaloes were recorded in Brahmaur.&#10;&#10;This confirms that climate placed practical limits on livestock choices.">
     <div class="topbar reveal"><span>Section 01 · Evidence</span><span>Chamba 1881–1961</span></div>
     <div class="quote-panel bg-magenta reveal" style="left:var(--pad);top:130px;width:1150px;height:600px;--d:.1s">
         <div class="quote-mark">“</div>
@@ -597,7 +598,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      12 · RESULT: FIGURE 1 LEXICAL FREQUENCIES
      ===================================================== -->
-<section class="slide" data-notes="Figure 1 asks whether the texts themselves follow the economies. They do. In Brahmaur the most frequent words are temple, Gaddi, sheep and Sipi. In Chitrari they are temple and Shiva. In Maingal they are Gujjar, Brahmin, Muslim and Lohar. &#x27;Gujjar&#x27; scores zero in Brahmaur and 2.75 per thousand words in Maingal. One caution: these numbers measure what the surveyor paid attention to, not how many people lived there.">
+<section class="slide" data-notes="We also compared keywords across the three surveys, adjusting the counts per 1,000 words. Brahmaur gives more attention to Gaddis, sheep and Sipis, and Maingal to Gujjars, Brahmins and Lohars. In Chitrari, “temple” is the most frequent term, and Halis appear more often than in the other two surveys.&#10;&#10;These figures show what each survey discussed most, not the actual population of these groups.">
     <div class="topbar reveal"><span>Section 01 · Result</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">The texts follow the economy</h2>
     <div class="fig reveal" style="position:absolute;left:var(--pad);top:250px;width:1340px;height:620px;--d:.15s">
@@ -628,7 +629,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      13 · DEAD LABOUR NEEDS LIVING LABOUR
      ===================================================== -->
-<section class="slide" data-notes="Now ownership and labour. Each card reads the same way: the number, what it counts, a comparison, and the page it comes from. In Brahmaur, Rajputs and Brahmans own 97.9 percent of the village&#x27;s 4,484 sheep and goats. They are about 75 percent of the people, so the flocks are even more concentrated than the population: 8.1 animals per person for them, 0.8 for the Sipis. That stored wealth is what we call dead labour. But flocks need herders. A hired shepherd, a pohal, earns two or four sheep out of every hundred he herds, plus two rupees a month, meals, clothes and wool; that is page 44 of the survey. Sipis, who own only 2 percent of the flocks, also shear, weave and drum at the Nawala feast. In Chitrari, purity rules kept Brahmins from gripping the plough, so just six Halis, from two households, did the ploughing in a village of 311 Brahmins, for a share of the crop. In Maingal, two Lohar households are the only smiths among forty. They forge and mend the ploughshares and sickles of Gujjar and Hindu farmers alike, and are paid not in cash but in khalian, sheaves from the threshing floor. In every village the owners depended on a small group of workers, and the workers depended on the owners for their living. Dependence ran both ways, but unequally.">
+<section class="slide" data-notes="The evidence reveals a division between ownership and labour. In Brahmaur, Rajputs and Brahmins owned 97.9% of the flocks, while Sipis worked as shepherds and artisans. In Chitrari, Halis worked as ploughmen. In Maingal, Lohars provided blacksmith services and received grain.&#10;&#10;This shows that control over productive resources and the supply of labour were not equally distributed.">
     <div class="topbar reveal"><span>Section 02 · Labour</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">Owners needed workers</h2>
     <p class="body-sm reveal" style="--d:.1s;position:absolute;right:var(--pad);top:116px;width:470px;border-left:6px solid var(--ink);padding-left:22px">Upper castes held the stored wealth: flocks and land. Small service castes did the work, paid mostly in kind. <b>Each side needed the other, but not equally.</b></p>
@@ -701,7 +702,7 @@ body.editing [contenteditable="true"] { outline: 2px dashed rgba(199,59,122,.6);
 <!-- =====================================================
      14 · RESULT: EXCHANGE NETWORK (redrawn Figure 3)
      ===================================================== -->
-<section class="slide" data-notes="Figure 3 maps the 12 documented exchanges: groups on the left, and on the right the medium they were paid in. No single currency dominates. Cash pays shepherds and buys Gujjar ghee in the Chamba bazaar. Crop shares pay Halis and temple pipers. Grain, dung and sheep-penning are bartered. And ritual gifts, like the sacrificed ram&#x27;s neck, go to Sipi drummers. Exchange was also the most frequent theme in our coded passages, 9 of 20. Markets grew over this period, but custom did not disappear: the economy worked in several tiers at once.">
+<section class="slide" data-notes="Finally, we mapped 12 documented exchange relationships. These included cash payments, crop shares, goods and ritual gifts.&#10;&#10;The important finding is that the village economy did not depend only on cash. Different communities exchanged goods and services in several ways, creating economic interdependence.">
     <div class="topbar reveal"><span>Section 02 · Result</span><span>Chamba 1881–1961</span></div>
     <h2 class="h-page reveal" style="--d:.05s">Who exchanged with whom</h2>
     <div class="fig reveal" style="position:absolute;left:var(--pad);top:250px;width:1170px;height:720px;background:var(--paper);padding:20px 24px;--d:.15s">
